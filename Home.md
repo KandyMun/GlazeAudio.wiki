@@ -9,7 +9,7 @@ GlazeAudio – muzikos atsiliepimų platforma, kurioje kiekviena daina vertinama
    - Sistemos paskirtis
    - Funkciniai reikalavimai
 2. [[2. Sistemos architektūra|2 Sistemos architektūra]]
-3. [[3. Naudotojo sąsajos projektas|3 Naudotojo sąsajos projektas]]
+3. [[3. Naudotojo sąsaja|3 Naudotojo sąsaja]]
    - Pagrindinis puslapis
    - Albumo puslapis
    - Dainos puslapis
