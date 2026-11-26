@@ -5,7 +5,7 @@
 - Serverio pusė (Back-End) – ASP.NET Core 10 Minimal API su EF Core ir JWT autentifikacija, talpinama Azure App Service
 - Duomenų bazė – Azure SQL Database (MSSQL)
 
-2.1 paveikslėlyje pavaizduota sistemos diegimo diagrama. Sistemos talpinimui naudojamas Microsoft Azure debesis, resursų grupė `glazeaudio-rg`. Kiekviena sistemos dalis diegiama į atskirą Azure paslaugą. Internetinė aplikacija naršyklei pateikiama per HTTPS protokolą. Aplikacija per HTTPS kreipiasi į GlazeAudio API, siųsdama JWT prieigos žetoną. GlazeAudio API vykdo duomenų mainus su duomenų baze – tam naudojama EF Core ORM sąsaja (TDS protokolas, 1433 prievadas).
+Paveikslėlyje pavaizduota sistemos diegimo diagrama. Sistemos talpinimui naudojamas Microsoft Azure. Kiekviena sistemos dalis diegiama į atskirą Azure paslaugą. Internetinė aplikacija naršyklei pateikiama per HTTPS protokolą. Aplikacija per HTTPS kreipiasi į GlazeAudio API, siųsdama JWT prieigos žetoną. GlazeAudio API vykdo duomenų mainus su duomenų baze.
 
 <p align="center"><img src="images/diegimo-diagrama.png" alt="Diegimo diagrama" width="900"><br><em>2.1 pav. Sistemos GlazeAudio diegimo diagrama</em></p>
 
