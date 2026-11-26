@@ -1,4 +1,4 @@
-# 3. Naudotojo sąsajos projektas
+# 3. Naudotojo sąsaja
 
 ## 3.1. Pagrindinis puslapis
 
