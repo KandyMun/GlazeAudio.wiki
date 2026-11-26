@@ -1,9 +1,3 @@
-# GlazeAudio – projekto ataskaita
-
-**Saityno taikomųjų programų projektavimas (P175B124)**<br>
-Studentas: Mantas Maščinskas, IFF-3/3<br>
-Dėstytojai: Lukas Navickas, Simonas Baltulionis
-
 GlazeAudio – muzikos atsiliepimų platforma, kurioje kiekviena daina vertinama pagal keturis aspektus: žodžius, melodiją, nuotaiką ir išraiškingumą. Projektą sudaro REST API (ASP.NET Core), naudotojo sąsaja (React) ir Azure SQL duomenų bazė; visa sistema talpinama Microsoft Azure debesyje.
 
 - Projekto kodas: [https://github.com/KandyMun/GlazeAudio](https://github.com/KandyMun/GlazeAudio)
